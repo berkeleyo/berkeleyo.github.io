@@ -1,5 +1,5 @@
-title: "Berkeley O — Lead Cloud & DevOps Engineer"
-description: "Production-grade architectures, runbooks, and automation across Azure, GCP, and Microsoft 365."
+title: "Berkeley Orogodo — Senior Cloud Network Engineer"
+description: "Cloud networking, infrastructure security, AWS, Azure, Cloudflare and enterprise systems engineering by Berkeley Orogodo."
 url: "https://berkeleyo.github.io"
 remote_theme: "mmistakes/minimal-mistakes@4.24.0"
 minimal_mistakes_skin: "dark"
@@ -22,7 +22,7 @@ defaults:
 author:
   name: "Berkeley O"
   avatar: /assets/images/avatar.png
-  bio: "Lead Cloud & DevOps Engineer — secure, scalable platforms on Azure, GCP, and Microsoft 365."
+  bio: "Senior Cloud Network Engineer — cloud networking, infrastructure security, automation and enterprise MCP integration."
   location: "UK & Remote"
   links:
     - label: "GitHub"
@@ -30,7 +30,7 @@ author:
       url: "https://github.com/berkeleyo"
     - label: "LinkedIn"
       icon: "fab fa-linkedin"
-      url: "https://www.linkedin.com/in/<your-handle>"
+      url: "https://www.linkedin.com/in/berkeleyorogodo/"
 logo: /assets/images/site-logo.png
 markdown: kramdown
 highlighter: rouge
